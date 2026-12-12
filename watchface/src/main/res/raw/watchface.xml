@@ -3,163 +3,101 @@
     <Metadata key="CLOCK_TYPE" value="DIGITAL"/>
     <Metadata key="PREVIEW_TIME" value="10:08:32"/>
     <Scene backgroundColor="#ff070908">
-        <!-- Brushed-metal outer bezel -->
+        <!-- Refined brushed-metal bezel -->
         <PartDraw x="12" y="12" width="426" height="426">
-            <Ellipse x="0" y="0" width="426" height="426">
-                <Stroke color="#ff77796f" thickness="2.2"/>
-            </Ellipse>
-            <Ellipse x="7" y="7" width="412" height="412">
-                <Stroke color="#ff292d29" thickness="1.5"/>
-            </Ellipse>
-            <Ellipse x="17" y="17" width="392" height="392">
-                <Stroke color="#ff55594e" thickness="1"/>
-            </Ellipse>
-            <Variant mode="AMBIENT" target="alpha" value="55"/>
+            <Ellipse x="0" y="0" width="426" height="426"><Stroke color="#ff858879" thickness="2.2"/></Ellipse>
+            <Ellipse x="7" y="7" width="412" height="412"><Stroke color="#ff292d29" thickness="1.5"/></Ellipse>
+            <Ellipse x="17" y="17" width="392" height="392"><Stroke color="#ff55594e" thickness="1"/></Ellipse>
+            <Variant mode="AMBIENT" target="alpha" value="48"/>
         </PartDraw>
 
-        <!-- Subtle vertical and horizontal instrument detailing -->
         <PartDraw x="35" y="35" width="380" height="380">
-            <Line startX="190" startY="0" endX="190" endY="26">
-                <Stroke color="#ff55594e" thickness="1"/>
-            </Line>
-            <Line startX="190" startY="354" endX="190" endY="380">
-                <Stroke color="#ff55594e" thickness="1"/>
-            </Line>
-            <Line startX="0" startY="190" endX="24" endY="190">
-                <Stroke color="#ff55594e" thickness="1"/>
-            </Line>
-            <Line startX="356" startY="190" endX="380" endY="190">
-                <Stroke color="#ff55594e" thickness="1"/>
-            </Line>
-            <Variant mode="AMBIENT" target="alpha" value="35"/>
+            <Line startX="190" startY="0" endX="190" endY="26"><Stroke color="#ff68705a" thickness="1"/></Line>
+            <Line startX="190" startY="354" endX="190" endY="380"><Stroke color="#ff68705a" thickness="1"/></Line>
+            <Line startX="0" startY="190" endX="24" endY="190"><Stroke color="#ff68705a" thickness="1"/></Line>
+            <Line startX="356" startY="190" endX="380" endY="190"><Stroke color="#ff68705a" thickness="1"/></Line>
+            <Variant mode="AMBIENT" target="alpha" value="28"/>
         </PartDraw>
 
-        <PartText x="0" y="58" width="450" height="30">
-            <Text align="CENTER">
-                <Font family="SYNC_TO_DEVICE" size="19" weight="BOLD" color="#ffb6b8aa">O N E P L U S</Font>
-            </Text>
+        <PartText x="0" y="54" width="450" height="28">
+            <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="18" weight="BOLD" color="#ffc4c6b8">O N E P L U S</Font></Text>
         </PartText>
-        <PartText x="0" y="88" width="450" height="22">
-            <Text align="CENTER">
-                <Font family="SYNC_TO_DEVICE" size="12" weight="NORMAL" color="#ff858b78">H O R I Z O N   •   D I G I T A L</Font>
-            </Text>
+        <PartText x="0" y="82" width="450" height="20">
+            <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="11" weight="NORMAL" color="#ffa6ad83">H O R I Z O N   •   D I G I T A L</Font></Text>
         </PartText>
 
-        <DigitalClock x="0" y="145" width="450" height="112">
-            <TimeText format="hh:mm" hourFormat="24" alpha="255"
-                align="CENTER" x="0" y="0" width="450" height="112">
+        <DigitalClock x="0" y="137" width="450" height="112">
+            <TimeText format="hh:mm" hourFormat="24" alpha="255" align="CENTER" x="0" y="0" width="450" height="112">
                 <Variant mode="AMBIENT" target="alpha" value="0"/>
-                <Font family="SYNC_TO_DEVICE" size="100" weight="NORMAL"
-                    slant="NORMAL" color="#fff0f0e9"/>
+                <Font family="SYNC_TO_DEVICE" size="100" weight="NORMAL" color="#fff1f1e9"/>
             </TimeText>
-            <TimeText format="hh:mm" hourFormat="24" alpha="0"
-                align="CENTER" x="0" y="0" width="450" height="112">
+            <TimeText format="hh:mm" hourFormat="24" alpha="0" align="CENTER" x="0" y="0" width="450" height="112">
                 <Variant mode="AMBIENT" target="alpha" value="220"/>
-                <Font family="SYNC_TO_DEVICE" size="92" weight="NORMAL"
-                    slant="NORMAL" color="#ffe0e0d8"/>
+                <Font family="SYNC_TO_DEVICE" size="92" weight="NORMAL" color="#ffe5e6dc"/>
             </TimeText>
         </DigitalClock>
 
-        <PartDraw x="115" y="270" width="220" height="1">
-            <Line startX="0" startY="0" endX="220" endY="0">
-                <Stroke color="#ff77796a" thickness="1"/>
-            </Line>
-            <Variant mode="AMBIENT" target="alpha" value="45"/>
+        <PartDraw x="125" y="258" width="200" height="1">
+            <Line startX="0" startY="0" endX="200" endY="0"><Stroke color="#ff8a9073" thickness="1"/></Line>
+            <Variant mode="AMBIENT" target="alpha" value="35"/>
         </PartDraw>
-
-        <PartText x="0" y="273" width="450" height="26">
-            <Text align="CENTER">
-                <Font family="SYNC_TO_DEVICE" size="17" weight="NORMAL" color="#ffb7b9ac">
-                    <Template>%s  •  %s %s<Parameter expression="[DAY_OF_WEEK_S]"/><Parameter expression="[DAY]"/><Parameter expression="[MONTH_S]"/></Template>
-                </Font>
-            </Text>
+        <PartText x="0" y="263" width="450" height="25">
+            <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="16" weight="NORMAL" color="#ffc5c8b7"><Template>%s  •  %s %s<Parameter expression="[DAY_OF_WEEK_S]"/><Parameter expression="[DAY]"/><Parameter expression="[MONTH_S]"/></Template></Font></Text>
         </PartText>
 
-        <!-- Three live-data chronograph dials: steps, heart rate and battery -->
-        <PartDraw x="43" y="307" width="100" height="100">
-            <Ellipse x="0" y="0" width="100" height="100">
-                <Fill color="#ff101411"/>
-                <Stroke color="#ff77796b" thickness="2"/>
-            </Ellipse>
-            <Ellipse x="6" y="6" width="88" height="88">
-                <Stroke color="#ff343a32" thickness="1"/>
-            </Ellipse>
-            <Variant mode="AMBIENT" target="alpha" value="85"/>
+        <!-- Three compact chronograph instruments arranged on a lower arc -->
+        <PartDraw x="53" y="306" width="82" height="82">
+            <Ellipse x="0" y="0" width="82" height="82"><Fill color="#ff101511"/><Stroke color="#ffa0a58b" thickness="2"/></Ellipse>
+            <Ellipse x="5" y="5" width="72" height="72"><Stroke color="#ff41483a" thickness="1"/></Ellipse>
+            <Variant mode="AMBIENT" target="alpha" value="65"/>
         </PartDraw>
-        <PartDraw x="175" y="307" width="100" height="100">
-            <Ellipse x="0" y="0" width="100" height="100">
-                <Fill color="#ff101411"/>
-                <Stroke color="#ff77796b" thickness="2"/>
-            </Ellipse>
-            <Ellipse x="6" y="6" width="88" height="88">
-                <Stroke color="#ff343a32" thickness="1"/>
-            </Ellipse>
-            <Variant mode="AMBIENT" target="alpha" value="85"/>
+        <PartDraw x="184" y="327" width="82" height="82">
+            <Ellipse x="0" y="0" width="82" height="82"><Fill color="#ff101511"/><Stroke color="#ffa0a58b" thickness="2"/></Ellipse>
+            <Ellipse x="5" y="5" width="72" height="72"><Stroke color="#ff41483a" thickness="1"/></Ellipse>
+            <Variant mode="AMBIENT" target="alpha" value="65"/>
         </PartDraw>
-        <PartDraw x="307" y="307" width="100" height="100">
-            <Ellipse x="0" y="0" width="100" height="100">
-                <Fill color="#ff101411"/>
-                <Stroke color="#ff77796b" thickness="2"/>
-            </Ellipse>
-            <Ellipse x="6" y="6" width="88" height="88">
-                <Stroke color="#ff343a32" thickness="1"/>
-            </Ellipse>
-            <Variant mode="AMBIENT" target="alpha" value="85"/>
+        <PartDraw x="315" y="306" width="82" height="82">
+            <Ellipse x="0" y="0" width="82" height="82"><Fill color="#ff101511"/><Stroke color="#ffa0a58b" thickness="2"/></Ellipse>
+            <Ellipse x="5" y="5" width="72" height="72"><Stroke color="#ff41483a" thickness="1"/></Ellipse>
+            <Variant mode="AMBIENT" target="alpha" value="65"/>
         </PartDraw>
 
-        <ComplicationSlot slotId="0" supportedTypes="SHORT_TEXT EMPTY"
-            x="50" y="314" width="86" height="78">
+        <ComplicationSlot slotId="0" supportedTypes="SHORT_TEXT EMPTY" x="59" y="312" width="70" height="62">
             <DefaultProviderPolicy defaultSystemProvider="STEP_COUNT" defaultSystemProviderType="SHORT_TEXT"/>
-            <BoundingOval x="0" y="0" width="86" height="78"/>
+            <BoundingOval x="0" y="0" width="70" height="62"/>
             <Complication type="SHORT_TEXT">
-                <PartText x="0" y="10" width="86" height="58">
+                <PartText x="0" y="3" width="70" height="56">
                     <Text align="CENTER" verticalAlign="CENTER">
-                        <Font family="SYNC_TO_DEVICE" size="25" weight="BOLD" color="#ffe9e9df">
-                            <Template>%s<Parameter expression="[COMPLICATION.TEXT]"/></Template>
-                        </Font>
+                        <Font family="SYNC_TO_DEVICE" size="21" weight="BOLD" color="#fff0f0e5"><Template>%s<Parameter expression="[COMPLICATION.TEXT]"/></Template></Font>
                     </Text>
                 </PartText>
             </Complication>
         </ComplicationSlot>
-
-        <ComplicationSlot slotId="1" supportedTypes="SHORT_TEXT EMPTY"
-            x="182" y="314" width="86" height="78">
+        <ComplicationSlot slotId="1" supportedTypes="SHORT_TEXT EMPTY" x="190" y="333" width="70" height="62">
             <DefaultProviderPolicy defaultSystemProvider="HEART_RATE" defaultSystemProviderType="SHORT_TEXT"/>
-            <BoundingOval x="0" y="0" width="86" height="78"/>
+            <BoundingOval x="0" y="0" width="70" height="62"/>
             <Complication type="SHORT_TEXT">
-                <PartText x="0" y="10" width="86" height="58">
+                <PartText x="0" y="3" width="70" height="56">
                     <Text align="CENTER" verticalAlign="CENTER">
-                        <Font family="SYNC_TO_DEVICE" size="25" weight="BOLD" color="#ffe9e9df">
-                            <Template>%s<Parameter expression="[COMPLICATION.TEXT]"/></Template>
-                        </Font>
+                        <Font family="SYNC_TO_DEVICE" size="21" weight="BOLD" color="#fff0f0e5"><Template>%s<Parameter expression="[COMPLICATION.TEXT]"/></Template></Font>
                     </Text>
                 </PartText>
             </Complication>
         </ComplicationSlot>
-
-        <ComplicationSlot slotId="2" supportedTypes="SHORT_TEXT EMPTY"
-            x="314" y="314" width="86" height="78">
+        <ComplicationSlot slotId="2" supportedTypes="SHORT_TEXT EMPTY" x="321" y="312" width="70" height="62">
             <DefaultProviderPolicy defaultSystemProvider="WATCH_BATTERY" defaultSystemProviderType="SHORT_TEXT"/>
-            <BoundingOval x="0" y="0" width="86" height="78"/>
+            <BoundingOval x="0" y="0" width="70" height="62"/>
             <Complication type="SHORT_TEXT">
-                <PartText x="0" y="10" width="86" height="58">
+                <PartText x="0" y="3" width="70" height="56">
                     <Text align="CENTER" verticalAlign="CENTER">
-                        <Font family="SYNC_TO_DEVICE" size="25" weight="BOLD" color="#ffe9e9df">
-                            <Template>%s<Parameter expression="[COMPLICATION.TEXT]"/></Template>
-                        </Font>
+                        <Font family="SYNC_TO_DEVICE" size="21" weight="BOLD" color="#fff0f0e5"><Template>%s<Parameter expression="[COMPLICATION.TEXT]"/></Template></Font>
                     </Text>
                 </PartText>
             </Complication>
         </ComplicationSlot>
 
-        <PartText x="43" y="409" width="100" height="18">
-            <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="11" weight="BOLD" color="#ffa9ad9c">STEPS</Font></Text>
-        </PartText>
-        <PartText x="175" y="409" width="100" height="18">
-            <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="11" weight="BOLD" color="#ffa9ad9c">PULSE</Font></Text>
-        </PartText>
-        <PartText x="307" y="409" width="100" height="18">
-            <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="11" weight="BOLD" color="#ffa9ad9c">POWER</Font></Text>
-        </PartText>
+        <PartText x="48" y="389" width="92" height="17"><Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="10" weight="BOLD" color="#ffb5bd91">STEPS</Font></Text></PartText>
+        <PartText x="179" y="410" width="92" height="17"><Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="10" weight="BOLD" color="#ffb5bd91">PULSE</Font></Text></PartText>
+        <PartText x="310" y="389" width="92" height="17"><Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="10" weight="BOLD" color="#ffb5bd91">POWER</Font></Text></PartText>
     </Scene>
 </WatchFace>
