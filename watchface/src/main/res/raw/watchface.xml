@@ -5,17 +5,73 @@
     <Scene backgroundColor="#ff070908">
         <!-- Refined brushed-metal bezel -->
         <PartDraw x="12" y="12" width="426" height="426">
-            <Ellipse x="0" y="0" width="426" height="426"><Stroke color="#ff858879" thickness="2.2"/></Ellipse>
-            <Ellipse x="7" y="7" width="412" height="412"><Stroke color="#ff292d29" thickness="1.5"/></Ellipse>
-            <Ellipse x="17" y="17" width="392" height="392"><Stroke color="#ff55594e" thickness="1"/></Ellipse>
+            <Ellipse x="0" y="0" width="426" height="426"><Stroke color="#ffd0c9b8" thickness="2.2"/></Ellipse>
+            <Ellipse x="7" y="7" width="412" height="412"><Stroke color="#ff4a493f" thickness="1.5"/></Ellipse>
+            <Ellipse x="17" y="17" width="392" height="392"><Stroke color="#ff888475" thickness="1"/></Ellipse>
             <Variant mode="AMBIENT" target="alpha" value="48"/>
         </PartDraw>
 
         <PartDraw x="35" y="35" width="380" height="380">
-            <Line startX="190" startY="0" endX="190" endY="26"><Stroke color="#ff68705a" thickness="1"/></Line>
-            <Line startX="190" startY="354" endX="190" endY="380"><Stroke color="#ff68705a" thickness="1"/></Line>
-            <Line startX="0" startY="190" endX="24" endY="190"><Stroke color="#ff68705a" thickness="1"/></Line>
-            <Line startX="356" startY="190" endX="380" endY="190"><Stroke color="#ff68705a" thickness="1"/></Line>
+            <Line startX="190" startY="0" endX="190" endY="26"><Stroke color="#ffb4c66b" thickness="1"/></Line>
+            <Line startX="190" startY="354" endX="190" endY="380"><Stroke color="#ffb4c66b" thickness="1"/></Line>
+            <Line startX="0" startY="190" endX="24" endY="190"><Stroke color="#ffb4c66b" thickness="1"/></Line>
+            <Line startX="356" startY="190" endX="380" endY="190"><Stroke color="#ffb4c66b" thickness="1"/></Line>
+            <Line startX="209" startY="8" endX="210" endY="1"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="228" startY="11" endX="230" endY="4"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="247" startY="16" endX="249" endY="9"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="264" startY="23" endX="267" endY="16"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="277" startY="39" endX="285" endY="25"><Stroke color="#ffb4c66b" thickness="2"/></Line>
+            <Line startX="298" startY="42" endX="302" endY="36"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="312" startY="54" endX="317" endY="49"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="326" startY="68" endX="331" endY="63"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="338" startY="82" endX="344" endY="78"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="341" startY="103" endX="355" endY="95"><Stroke color="#ffb4c66b" thickness="2"/></Line>
+            <Line startX="357" startY="116" endX="364" endY="113"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="364" startY="133" endX="371" endY="131"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="369" startY="152" endX="376" endY="150"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="372" startY="171" endX="379" endY="170"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="372" startY="209" endX="379" endY="210"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="369" startY="228" endX="376" endY="230"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="364" startY="247" endX="371" endY="249"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="357" startY="264" endX="364" endY="267"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="341" startY="277" endX="355" endY="285"><Stroke color="#ffb4c66b" thickness="2"/></Line>
+            <Line startX="338" startY="298" endX="344" endY="302"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="326" startY="312" endX="331" endY="317"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="312" startY="326" endX="317" endY="331"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="298" startY="338" endX="302" endY="344"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="277" startY="341" endX="285" endY="355"><Stroke color="#ffb4c66b" thickness="2"/></Line>
+            <Line startX="264" startY="357" endX="267" endY="364"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="247" startY="364" endX="249" endY="371"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="228" startY="369" endX="230" endY="376"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="209" startY="372" endX="210" endY="379"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="171" startY="372" endX="170" endY="379"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="152" startY="369" endX="150" endY="376"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="133" startY="364" endX="131" endY="371"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="116" startY="357" endX="113" endY="364"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="103" startY="341" endX="95" endY="355"><Stroke color="#ffb4c66b" thickness="2"/></Line>
+            <Line startX="82" startY="338" endX="78" endY="344"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="68" startY="326" endX="63" endY="331"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="54" startY="312" endX="49" endY="317"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="42" startY="298" endX="36" endY="302"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="39" startY="277" endX="25" endY="285"><Stroke color="#ffb4c66b" thickness="2"/></Line>
+            <Line startX="23" startY="264" endX="16" endY="267"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="16" startY="247" endX="9" endY="249"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="11" startY="228" endX="4" endY="230"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="8" startY="209" endX="1" endY="210"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="8" startY="171" endX="1" endY="170"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="11" startY="152" endX="4" endY="150"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="16" startY="133" endX="9" endY="131"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="23" startY="116" endX="16" endY="113"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="39" startY="103" endX="25" endY="95"><Stroke color="#ffb4c66b" thickness="2"/></Line>
+            <Line startX="42" startY="82" endX="36" endY="78"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="54" startY="68" endX="49" endY="63"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="68" startY="54" endX="63" endY="49"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="82" startY="42" endX="78" endY="36"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="103" startY="39" endX="95" endY="25"><Stroke color="#ffb4c66b" thickness="2"/></Line>
+            <Line startX="116" startY="23" endX="113" endY="16"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="133" startY="16" endX="131" endY="9"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="152" startY="11" endX="150" endY="4"><Stroke color="#ff77776a" thickness="1"/></Line>
+            <Line startX="171" startY="8" endX="170" endY="1"><Stroke color="#ff77776a" thickness="1"/></Line>
             <Variant mode="AMBIENT" target="alpha" value="28"/>
         </PartDraw>
 
@@ -23,13 +79,13 @@
             <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="18" weight="BOLD" color="#ffc4c6b8">O N E P L U S</Font></Text>
         </PartText>
         <PartText x="0" y="82" width="450" height="20">
-            <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="11" weight="NORMAL" color="#ffa6ad83">H O R I Z O N   •   D I G I T A L</Font></Text>
+            <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="11" weight="NORMAL" color="#ffc0d17b">H O R I Z O N   •   D I G I T A L</Font></Text>
         </PartText>
 
         <DigitalClock x="0" y="137" width="450" height="112">
             <TimeText format="hh:mm" hourFormat="24" alpha="255" align="CENTER" x="0" y="0" width="450" height="112">
                 <Variant mode="AMBIENT" target="alpha" value="0"/>
-                <Font family="SYNC_TO_DEVICE" size="100" weight="NORMAL" color="#fff1f1e9"/>
+                <Font family="SYNC_TO_DEVICE" size="94" weight="NORMAL" color="#fff1f1e9"/>
             </TimeText>
             <TimeText format="hh:mm" hourFormat="24" alpha="0" align="CENTER" x="0" y="0" width="450" height="112">
                 <Variant mode="AMBIENT" target="alpha" value="220"/>
@@ -38,7 +94,7 @@
         </DigitalClock>
 
         <PartDraw x="125" y="258" width="200" height="1">
-            <Line startX="0" startY="0" endX="200" endY="0"><Stroke color="#ff8a9073" thickness="1"/></Line>
+            <Line startX="0" startY="0" endX="200" endY="0"><Stroke color="#ffb4c66b" thickness="1"/></Line>
             <Variant mode="AMBIENT" target="alpha" value="35"/>
         </PartDraw>
         <PartText x="0" y="263" width="450" height="25">
@@ -46,23 +102,23 @@
         </PartText>
 
         <!-- Three compact chronograph instruments arranged on a lower arc -->
-        <PartDraw x="53" y="306" width="82" height="82">
-            <Ellipse x="0" y="0" width="82" height="82"><Fill color="#ff101511"/><Stroke color="#ffa0a58b" thickness="2"/></Ellipse>
-            <Ellipse x="5" y="5" width="72" height="72"><Stroke color="#ff41483a" thickness="1"/></Ellipse>
+        <PartDraw x="77" y="291" width="82" height="82">
+            <Ellipse x="0" y="0" width="82" height="82"><Fill color="#ff171c0e"/><Stroke color="#ffc8c2b0" thickness="2"/></Ellipse>
+            <Ellipse x="5" y="5" width="72" height="72"><Stroke color="#ff82934c" thickness="1"/></Ellipse>
             <Variant mode="AMBIENT" target="alpha" value="65"/>
         </PartDraw>
-        <PartDraw x="184" y="327" width="82" height="82">
-            <Ellipse x="0" y="0" width="82" height="82"><Fill color="#ff101511"/><Stroke color="#ffa0a58b" thickness="2"/></Ellipse>
-            <Ellipse x="5" y="5" width="72" height="72"><Stroke color="#ff41483a" thickness="1"/></Ellipse>
+        <PartDraw x="184" y="310" width="82" height="82">
+            <Ellipse x="0" y="0" width="82" height="82"><Fill color="#ff171c0e"/><Stroke color="#ffc8c2b0" thickness="2"/></Ellipse>
+            <Ellipse x="5" y="5" width="72" height="72"><Stroke color="#ff82934c" thickness="1"/></Ellipse>
             <Variant mode="AMBIENT" target="alpha" value="65"/>
         </PartDraw>
-        <PartDraw x="315" y="306" width="82" height="82">
-            <Ellipse x="0" y="0" width="82" height="82"><Fill color="#ff101511"/><Stroke color="#ffa0a58b" thickness="2"/></Ellipse>
-            <Ellipse x="5" y="5" width="72" height="72"><Stroke color="#ff41483a" thickness="1"/></Ellipse>
+        <PartDraw x="291" y="291" width="82" height="82">
+            <Ellipse x="0" y="0" width="82" height="82"><Fill color="#ff171c0e"/><Stroke color="#ffc8c2b0" thickness="2"/></Ellipse>
+            <Ellipse x="5" y="5" width="72" height="72"><Stroke color="#ff82934c" thickness="1"/></Ellipse>
             <Variant mode="AMBIENT" target="alpha" value="65"/>
         </PartDraw>
 
-        <ComplicationSlot slotId="0" supportedTypes="SHORT_TEXT EMPTY" x="59" y="312" width="70" height="62">
+        <ComplicationSlot slotId="0" supportedTypes="SHORT_TEXT EMPTY" x="83" y="292" width="70" height="62">
             <DefaultProviderPolicy defaultSystemProvider="STEP_COUNT" defaultSystemProviderType="SHORT_TEXT"/>
             <BoundingOval x="0" y="0" width="70" height="62"/>
             <Complication type="SHORT_TEXT">
@@ -73,7 +129,7 @@
                 </PartText>
             </Complication>
         </ComplicationSlot>
-        <ComplicationSlot slotId="1" supportedTypes="SHORT_TEXT EMPTY" x="190" y="333" width="70" height="62">
+        <ComplicationSlot slotId="1" supportedTypes="SHORT_TEXT EMPTY" x="190" y="311" width="70" height="62">
             <DefaultProviderPolicy defaultSystemProvider="HEART_RATE" defaultSystemProviderType="SHORT_TEXT"/>
             <BoundingOval x="0" y="0" width="70" height="62"/>
             <Complication type="SHORT_TEXT">
@@ -84,20 +140,20 @@
                 </PartText>
             </Complication>
         </ComplicationSlot>
-        <ComplicationSlot slotId="2" supportedTypes="SHORT_TEXT EMPTY" x="321" y="312" width="70" height="62">
+        <ComplicationSlot slotId="2" supportedTypes="SHORT_TEXT EMPTY" x="297" y="292" width="70" height="62">
             <DefaultProviderPolicy defaultSystemProvider="WATCH_BATTERY" defaultSystemProviderType="SHORT_TEXT"/>
             <BoundingOval x="0" y="0" width="70" height="62"/>
             <Complication type="SHORT_TEXT">
                 <PartText x="0" y="3" width="70" height="56">
                     <Text align="CENTER" verticalAlign="CENTER">
-                        <Font family="SYNC_TO_DEVICE" size="21" weight="BOLD" color="#fff0f0e5"><Template>%s<Parameter expression="[COMPLICATION.TEXT]"/></Template></Font>
+                        <Font family="SYNC_TO_DEVICE" size="21" weight="BOLD" color="#fff0f0e5"><Template>%s%%<Parameter expression="[COMPLICATION.TEXT]"/></Template></Font>
                     </Text>
                 </PartText>
             </Complication>
         </ComplicationSlot>
 
-        <PartText x="48" y="389" width="92" height="17"><Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="10" weight="BOLD" color="#ffb5bd91">STEPS</Font></Text></PartText>
-        <PartText x="179" y="410" width="92" height="17"><Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="10" weight="BOLD" color="#ffb5bd91">PULSE</Font></Text></PartText>
-        <PartText x="310" y="389" width="92" height="17"><Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="10" weight="BOLD" color="#ffb5bd91">POWER</Font></Text></PartText>
+        <PartText x="72" y="344" width="92" height="17"><Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="10" weight="BOLD" color="#ffc6d77e">STEPS</Font></Text></PartText>
+        <PartText x="179" y="363" width="92" height="17"><Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="10" weight="BOLD" color="#ffc6d77e">PULSE</Font></Text></PartText>
+        <PartText x="286" y="344" width="92" height="17"><Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="10" weight="BOLD" color="#ffc6d77e">POWER</Font></Text></PartText>
     </Scene>
 </WatchFace>
