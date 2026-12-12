@@ -115,7 +115,7 @@
                 <PartText x="0" y="10" width="86" height="58">
                     <Text align="CENTER" verticalAlign="CENTER">
                         <Font family="SYNC_TO_DEVICE" size="25" weight="BOLD" color="#ffe9e9df">
-                            <Template><Parameter expression="[COMPLICATION.TEXT]"/></Template>
+                            <Template>%s<Parameter expression="[COMPLICATION.TEXT]"/></Template>
                         </Font>
                     </Text>
                 </PartText>
@@ -130,7 +130,7 @@
                 <PartText x="0" y="10" width="86" height="58">
                     <Text align="CENTER" verticalAlign="CENTER">
                         <Font family="SYNC_TO_DEVICE" size="25" weight="BOLD" color="#ffe9e9df">
-                            <Template><Parameter expression="[COMPLICATION.TEXT]"/></Template>
+                            <Template>%s<Parameter expression="[COMPLICATION.TEXT]"/></Template>
                         </Font>
                     </Text>
                 </PartText>
@@ -145,20 +145,20 @@
                 <PartText x="0" y="10" width="86" height="58">
                     <Text align="CENTER" verticalAlign="CENTER">
                         <Font family="SYNC_TO_DEVICE" size="25" weight="BOLD" color="#ffe9e9df">
-                            <Template><Parameter expression="[COMPLICATION.TEXT]"/></Template>
+                            <Template>%s<Parameter expression="[COMPLICATION.TEXT]"/></Template>
                         </Font>
                     </Text>
                 </PartText>
             </Complication>
         </ComplicationSlot>
 
-        <PartText x="43" y="397" width="100" height="18">
+        <PartText x="43" y="409" width="100" height="18">
             <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="11" weight="BOLD" color="#ffa9ad9c">STEPS</Font></Text>
         </PartText>
-        <PartText x="175" y="397" width="100" height="18">
+        <PartText x="175" y="409" width="100" height="18">
             <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="11" weight="BOLD" color="#ffa9ad9c">PULSE</Font></Text>
         </PartText>
-        <PartText x="307" y="397" width="100" height="18">
+        <PartText x="307" y="409" width="100" height="18">
             <Text align="CENTER"><Font family="SYNC_TO_DEVICE" size="11" weight="BOLD" color="#ffa9ad9c">POWER</Font></Text>
         </PartText>
     </Scene>
