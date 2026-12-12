@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WatchFace width="450" height="450">
+    <Metadata key="CLOCK_TYPE" value="DIGITAL"/>
+    <Metadata key="PREVIEW_TIME" value="10:08:32"/>
+    <Scene backgroundColor="#ff080a09">
+        <DigitalClock x="0" y="0" width="450" height="450">
+            <TimeText format="hh:mm" hourFormat="SYNC_TO_DEVICE"
+                align="CENTER" x="0" y="172" width="450" height="105">
+                <Variant mode="AMBIENT" target="alpha" value="0"/>
+                <Font family="SYNC_TO_DEVICE" size="116" weight="NORMAL"
+                    slant="NORMAL" color="#ffe7e6df"/>
+            </TimeText>
+            <TimeText format="hh:mm" hourFormat="SYNC_TO_DEVICE"
+                align="CENTER" x="0" y="172" width="450" height="105" alpha="0">
+                <Variant mode="AMBIENT" target="alpha" value="255"/>
+                <Font family="SYNC_TO_DEVICE" size="112" weight="THIN"
+                    slant="NORMAL" color="#ffffffff"/>
+            </TimeText>
+        </DigitalClock>
+        <Group x="0" y="0" width="450" height="450">
+            <PartText x="0" y="292" width="450" height="42">
+                <Text align="CENTER">
+                    <Font family="SYNC_TO_DEVICE" size="25" weight="NORMAL"
+                        color="#ffb5b4a8">H O R I Z O N</Font>
+                </Text>
+            </PartText>
+            <PartText x="0" y="342" width="450" height="32">
+                <Text align="CENTER">
+                    <Font family="SYNC_TO_DEVICE" size="18" weight="NORMAL"
+                        color="#ff8f927f">DIGITAL  •  PREMIUM</Font>
+                </Text>
+            </PartText>
+        </Group>
+    </Scene>
+</WatchFace>
