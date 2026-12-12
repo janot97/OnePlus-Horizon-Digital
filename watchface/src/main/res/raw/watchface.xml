@@ -46,10 +46,17 @@
         </PartText>
 
         <DigitalClock x="0" y="145" width="450" height="112">
-            <TimeText format="hh:mm" hourFormat="24"
+            <TimeText format="hh:mm" hourFormat="24" alpha="255"
                 align="CENTER" x="0" y="0" width="450" height="112">
+                <Variant mode="AMBIENT" target="alpha" value="0"/>
                 <Font family="SYNC_TO_DEVICE" size="100" weight="NORMAL"
                     slant="NORMAL" color="#fff0f0e9"/>
+            </TimeText>
+            <TimeText format="hh:mm" hourFormat="24" alpha="0"
+                align="CENTER" x="0" y="0" width="450" height="112">
+                <Variant mode="AMBIENT" target="alpha" value="220"/>
+                <Font family="SYNC_TO_DEVICE" size="92" weight="NORMAL"
+                    slant="NORMAL" color="#ffe0e0d8"/>
             </TimeText>
         </DigitalClock>
 
