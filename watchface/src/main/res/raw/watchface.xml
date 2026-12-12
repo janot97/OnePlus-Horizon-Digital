@@ -45,18 +45,11 @@
             </Text>
         </PartText>
 
-        <DigitalClock x="0" y="0" width="450" height="450">
+        <DigitalClock x="0" y="145" width="450" height="112">
             <TimeText format="HH:mm" hourFormat="SYNC_TO_DEVICE"
-                align="CENTER" x="0" y="154" width="450" height="112">
-                <Variant mode="AMBIENT" target="alpha" value="0"/>
-                <Font family="SYNC_TO_DEVICE" size="106" weight="NORMAL"
+                align="CENTER" x="0" y="0" width="450" height="112">
+                <Font family="SYNC_TO_DEVICE" size="100" weight="NORMAL"
                     slant="NORMAL" color="#fff0f0e9"/>
-            </TimeText>
-            <TimeText format="HH:mm" hourFormat="SYNC_TO_DEVICE"
-                align="CENTER" x="0" y="154" width="450" height="112" alpha="0">
-                <Variant mode="AMBIENT" target="alpha" value="255"/>
-                <Font family="SYNC_TO_DEVICE" size="102" weight="THIN"
-                    slant="NORMAL" color="#ffffffff"/>
             </TimeText>
         </DigitalClock>
 
@@ -67,10 +60,13 @@
             <Variant mode="AMBIENT" target="alpha" value="45"/>
         </PartDraw>
 
-        <TimeText format="EEE  •  dd MMM" hourFormat="SYNC_TO_DEVICE"
-            align="CENTER" x="0" y="273" width="450" height="26">
-            <Font family="SYNC_TO_DEVICE" size="17" weight="NORMAL" color="#ffb7b9ac"/>
-        </TimeText>
+        <PartText x="0" y="273" width="450" height="26">
+            <Text align="CENTER">
+                <Font family="SYNC_TO_DEVICE" size="17" weight="NORMAL" color="#ffb7b9ac">
+                    <Template>%s  •  %s %s<Parameter expression="[DAY_OF_WEEK_S]"/><Parameter expression="[DAY]"/><Parameter expression="[MONTH_S]"/></Template>
+                </Font>
+            </Text>
+        </PartText>
 
         <!-- Three live-data chronograph dials: steps, heart rate and battery -->
         <PartDraw x="43" y="307" width="100" height="100">
