@@ -19,6 +19,10 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
+      - name: Validate Watch Face Format XML
+        run: |
+          curl -L --fail https://github.com/google/watchface/releases/download/latest/wff-validator.jar -o wff-validator.jar
+          java -jar wff-validator.jar 2 watchface/src/main/res/raw/watchface.xml
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
